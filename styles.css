@@ -1,0 +1,138 @@
+/* CUSTOMIZE HERE — spacing, radius, sidebar, typography */
+.stApp {background: var(--bg); font-family: var(--font);}
+.block-container {max-width: 1440px; padding-top: 2rem; padding-bottom: 3rem;}
+[data-testid="stSidebar"] {background: var(--navy);}
+[data-testid="stSidebar"] * {color: #E2E8F0;}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h1 {color:#fff;}
+.hero {background:linear-gradient(115deg,var(--navy),#1e40af);color:white;padding:30px;border-radius:20px;margin-bottom:24px;}
+.hero h1 {color:white;margin:8px 0;font-size:36px;}
+.eyebrow {font-size:12px;letter-spacing:2px;font-weight:700;color:#93c5fd;}
+[data-testid="stMetric"] {background:white;border:1px solid #E2E8F0;border-radius:16px;padding:18px;box-shadow:0 4px 16px #0f172a08;}
+[data-testid="stVerticalBlockBorderWrapper"] {background:white;border-radius:16px;}
+.stButton button {border-radius:10px;font-weight:600;}
+
+/* CUSTOMIZE HERE — permanent desktop sidebar */
+@media (min-width: 768px) {
+    [data-testid="stSidebar"] {
+        min-width: 260px !important;
+        max-width: 260px !important;
+        width: 260px !important;
+        transform: none !important;
+        margin-left: 0 !important;
+        visibility: visible !important;
+    }
+    [data-testid="stSidebarCollapseButton"],
+    [data-testid="stSidebarCollapsedControl"],
+    [data-testid="collapsedControl"],
+    [data-testid="stSidebar"] button[aria-label="Collapse sidebar"],
+    [data-testid="stSidebar"] button[title="Collapse sidebar"] {
+        display: none !important;
+    }
+}
+/* Mobile retains native collapse controls for usability. */
+
+/* CUSTOMIZE HERE — reference-inspired modular layout */
+.block-container {padding-top: 1.5rem; max-width: 1600px;}
+.brand {padding: 24px 8px 30px; border-bottom: 1px solid #334155;}
+.brand strong {display:block;font-size: 28px;letter-spacing: 2px;color:white;}
+.brand small {display:block;font-size:11px;color:#94a3b8;}
+.nav-label {font-size:11px;letter-spacing:2px;color:#60a5fa!important;margin:20px 0 8px;}
+[data-testid="stSidebar"] .stButton button {border:0;border-bottom:1px solid #334155;border-radius:0;min-height:48px;justify-content:flex-start;background:transparent;text-align:left;}
+[data-testid="stSidebar"] .stButton button[kind="primary"] {background:#244667;border-left:3px solid #60a5fa;}
+[data-testid="stSidebar"] .stButton button:hover {background:#244667;}
+.topbar {background:white;border-bottom:1px solid #e2e8f0;padding:15px 18px;font-size:12px;font-weight:700;letter-spacing:1px;color:#334155;margin-bottom:12px;}
+.topbar span {float:right;color:#64748b;font-size:10px;}
+.hero {background:transparent;color:#142131;padding:8px 0 12px;border-radius:0;margin-bottom:8px;}
+.hero h1 {color:#142131;font-size:28px;}
+.eyebrow {display:none;}
+[data-testid="stMetric"] {border-radius:5px;box-shadow:none;padding:14px;}
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius:5px;}
+@media (min-width:768px) {
+[data-testid="stSidebarHeader"] button, [data-testid="stSidebarCollapseButton"], [data-testid="stSidebarCollapsedControl"], [data-testid="collapsedControl"] {display:none!important;}
+}
+
+/* CUSTOMIZE HERE — remove native Streamlit toolbar */
+[data-testid="stAppDeployButton"], #MainMenu, [data-testid="stToolbar"], [data-testid="stDecoration"] {display:none !important;}
+@media (min-width: 768px) {
+    [data-testid="stHeader"] {display:none !important;}
+    .block-container {padding-top: 1.5rem !important; padding-bottom: 2rem !important;}
+}
+/* Keep mobile header and sidebar access available. */
+@media (max-width: 767px) {
+    .block-container {padding-top: 4rem !important;}
+}
+
+/* CUSTOMIZE HERE — balanced sidebar */
+[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {
+    padding-top: 1rem !important;
+    padding-bottom: 0.75rem !important;
+}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap: 0.5rem !important;}
+[data-testid="stSidebar"] .brand {padding: 8px 8px 14px !important;}
+[data-testid="stSidebar"] .brand strong {font-size: 26px !important; line-height: 1.25;}
+[data-testid="stSidebar"] .brand small {font-size: 11px !important; line-height: 1.5;}
+[data-testid="stSidebar"] .nav-label {
+    display: block; margin: 0 !important; padding: 8px 0 4px !important;
+    font-size: 11px; line-height: 1.5 !important; min-height: 28px;
+    box-sizing: border-box;
+}
+[data-testid="stSidebar"] .stButton button {
+    min-height: 43px !important; padding: 8px 12px !important;
+    font-size: 14px !important;
+}
+[data-testid="stSidebar"] .stButton button p {font-size: 14px !important; margin: 0 !important; line-height: 1.4;}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {font-size: 11px !important; line-height: 1.5; margin: 0;}
+[data-testid="stSidebar"] hr {margin: 5px 0 !important;}
+@media (min-width: 768px) {
+    [data-testid="stSidebarHeader"] {display: none !important;}
+    [data-testid="stSidebarContent"] {padding-top: 0 !important;}
+}
+@media (max-height: 650px) {
+    [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap: 0.25rem !important;}
+    [data-testid="stSidebar"] .stButton button {min-height: 36px !important; padding: 5px 10px !important;}
+    [data-testid="stSidebar"] .brand {padding: 4px 8px 8px !important;}
+}
+
+/* CUSTOMIZE HERE — consistent sidebar navigation alignment */
+[data-testid="stSidebar"] .brand {
+    padding: 8px 8px 12px !important;
+    border-bottom: 0 !important;
+    margin-bottom: 8px !important;
+}
+[data-testid="stSidebar"] .stButton {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+[data-testid="stSidebar"] .stButton button {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 43px !important;
+    min-height: 43px !important;
+    padding: 8px 12px !important;
+    border: 0 !important;
+    border-left: 3px solid transparent !important;
+    border-bottom: 1px solid #334155 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+}
+[data-testid="stSidebar"] .stButton button[kind="primary"],
+[data-testid="stSidebar"] .stButton button[data-testid="stBaseButton-primary"] {
+    background: #244667 !important;
+    border-left-color: #60a5fa !important;
+}
+[data-testid="stSidebar"] .stButton button p {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+}
+@media (max-height: 650px) {
+    [data-testid="stSidebar"] .stButton button {
+        height: 36px !important;
+        min-height: 36px !important;
+        padding: 5px 10px !important;
+    }
+}
